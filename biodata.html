@@ -5,47 +5,60 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Biodata Joshua Folwer Raynaldo Naibaho, mahasiswa Sistem Informasi.">
   <title>Biodata - Joshua Folwer Raynaldo Naibaho</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="biodatastyle.css">
+  <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
 </head>
-<body>
+<body class="bg-slate-50 text-slate-800 flex flex-col min-h-screen font-sans">
 
-  <header>
-    <div class="header1">
-      <h1>Joshua Folwer Raynaldo Naibaho</h1>
+  <!-- Header & Navigation (Konsisten dengan index.html) -->
+  <header class="bg-slate-900 text-white shadow-md">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
+      <h1 class="text-xl font-bold tracking-tight text-sky-400">
+        Joshua Folwer Raynaldo Naibaho
+      </h1>
       <nav>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="biodata.html" class="active">Biodata</a></li>
-          <li><a href="myHoliday.html">My Holiday</a></li>
-          <li><a href="contact.html">Contact Me</a></li>
+        <ul class="flex flex-wrap justify-center gap-6 text-sm font-medium">
+          <li><a href="index.html" class="text-slate-300 hover:text-white transition">Home</a></li>
+          <li><a href="biodata.html" class="text-sky-400 border-b-2 border-sky-400 pb-1">Biodata</a></li>
+          <li><a href="myHoliday.html" class="text-slate-300 hover:text-white transition">My Holiday</a></li>
+          <li><a href="contact.html" class="text-slate-300 hover:text-white transition">Contact Me</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main>
-    <h2 class="page-title">Biodata</h2>
+  <!-- Main Content -->
+  <main class="flex-grow max-w-5xl w-full mx-auto px-6 py-12 space-y-10">
+    <h2 class="text-3xl font-extrabold text-slate-900 border-b-2 border-sky-500 pb-2 inline-block">
+      Biodata
+    </h2>
 
-    <section class="profile" aria-labelledby="personal-heading">
-      <figure class="profile-photo">
-        <img src="Profil.png" alt="Foto profil Joshua Folwer Raynaldo Naibaho" width="200" height="267">
-        <figcaption>Joshua F. R. Naibaho</figcaption>
+    <!-- Bagian 1: Kartu Profil & Informasi Pribadi -->
+    <section aria-labelledby="personal-heading" class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-200 flex flex-col md:flex-row items-center md:items-start gap-8">
+      <figure class="shrink-0 text-center">
+        <img src="Profil.png" alt="Foto profil Joshua Folwer Raynaldo Naibaho" width="200" height="267" class="w-44 h-56 object-cover rounded-xl shadow-md border-2 border-sky-100 mx-auto">
+        <figcaption class="mt-3 text-sm font-semibold text-slate-600">
+          Joshua F. R. Naibaho
+        </figcaption>
       </figure>
 
-      <div class="profile-info">
-        <h3 id="personal-heading">Informasi Pribadi</h3>
-        <dl class="info-list">
-          <dt>Nama Lengkap</dt>
-          <dd>Joshua Folwer Raynaldo Naibaho</dd>
+      <div class="flex-1 space-y-4 w-full">
+        <h3 id="personal-heading" class="text-xl font-bold text-slate-900 border-b border-slate-100 pb-2">
+          Informasi Pribadi
+        </h3>
+        
+        <!-- Definition List (<dl>) ditata menjadi grid 2 kolom rapi -->
+        <dl class="grid grid-cols-1 sm:grid-cols-3 gap-y-2 gap-x-4 text-sm bg-slate-50 p-4 rounded-xl border border-slate-100">
+          <dt class="font-semibold text-slate-500">Nama Lengkap</dt>
+          <dd class="sm:col-span-2 font-medium text-slate-900">Joshua Folwer Raynaldo Naibaho</dd>
 
-          <dt>NIM</dt>
-          <dd>2582013</dd>
+          <dt class="font-semibold text-slate-500">NIM</dt>
+          <dd class="sm:col-span-2 font-medium text-slate-900">2582013</dd>
 
-          <dt>Program Studi</dt>
-          <dd>Sistem Informasi</dd>
+          <dt class="font-semibold text-slate-500">Program Studi</dt>
+          <dd class="sm:col-span-2 font-medium text-slate-900">Sistem Informasi</dd>
         </dl>
-        <p>
+
+        <p class="text-slate-600 leading-relaxed text-sm md:text-base pt-2">
           Halo! Saya Joshua, mahasiswa Sistem Informasi. Saya senang belajar
           hal-hal baru, terutama yang berhubungan dengan teknologi dan
           pengembangan web, dan juga Data.
@@ -53,42 +66,50 @@
       </div>
     </section>
 
-    <section class="section-block" aria-labelledby="bio-heading">
-      <h3 id="bio-heading">Tentang Saya</h3>
-      <p>
-        Halo nama saya Joshua, biasa dipanggil jojo, saya lahir di Jakarta timur,
-        namun saya tinggal di Bogor, saya hanya 2 bersaudara, dan saya adalah anak pertama
-        dan saya punya adik perempuan namanya Marcia.
-      </p>
-      <p>
-        Sedari kecil dikarenakan saya sangat suka bermain game, sehingga saya sangat tertarik dengan tekonlogi hingga membuat saya berkuliah di jurusan Sistem Informasi.
-        Saya punya pekerjaan impian, yaitu menjadi seorang Data Analyst, oleh karena itu dari sekarang saya sudah belajar banyak hal yang 
-        yang berhubungan dengan pekerjaan Data Analyst, seperti SQL, Python, Teblau, DLL.
-      </p>
-      <p>
-        Setelah lulus saya mau langsung mencari pekerjaan remote dengan client luar negri
-        supaya saya bisa mendapatkan penghasilan yang lebih layak dari pada di Indonesia, 
-        setelah itu saya akan menabung untuk kuliah S2, rencananya mau di ITB, doakan saya guys!
-      </p>
+    <!-- Bagian 2: Tentang Saya -->
+    <section aria-labelledby="bio-heading" class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-200 space-y-4">
+      <h3 id="bio-heading" class="text-xl font-bold text-slate-900 border-b border-slate-100 pb-2">
+        Tentang Saya
+      </h3>
+      <div class="space-y-4 text-slate-600 leading-relaxed text-sm md:text-base">
+        <p>
+          Halo nama saya Joshua, biasa dipanggil jojo, saya lahir di Jakarta timur,
+          namun saya tinggal di Bogor, saya hanya 2 bersaudara, dan saya adalah anak pertama
+          dan saya punya adik perempuan namanya Marcia.
+        </p>
+        <p>
+          Sedari kecil dikarenakan saya sangat suka bermain game, sehingga saya sangat tertarik dengan tekonlogi hingga membuat saya berkuliah di jurusan Sistem Informasi.
+          Saya punya pekerjaan impian, yaitu menjadi seorang Data Analyst, oleh karena itu dari sekarang saya sudah belajar banyak hal yang 
+          berhubungan dengan pekerjaan Data Analyst, seperti SQL, Python, Teblau, DLL.
+        </p>
+        <p>
+          Setelah lulus saya mau langsung mencari pekerjaan remote dengan client luar negri
+          supaya saya bisa mendapatkan penghasilan yang lebih layak dari pada di Indonesia, 
+          setelah itu saya akan menabung untuk kuliah S2, rencananya mau di ITB, doakan saya guys!
+        </p>
+      </div>
     </section>
 
-    <section class="section-block" aria-labelledby="hobby-heading">
-      <h3 id="hobby-heading">Hobi dan Minat</h3>
-      <div class="hobbies">
-        <article class="hobby-box">
-          <h4>Hobi Favorit</h4>
-          <p class="desc">Urutan dari yang paling saya sukai.</p>
-          <ol>
+    <!-- Bagian 3: Hobi dan Minat -->
+    <section aria-labelledby="hobby-heading" class="space-y-4">
+      <h3 id="hobby-heading" class="text-xl font-bold text-slate-900">
+        Hobi dan Minat
+      </h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <article class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+          <h4 class="text-lg font-bold text-sky-600">Hobi Favorit</h4>
+          <p class="text-xs text-slate-500 mt-1 mb-4">Urutan dari yang paling saya sukai.</p>
+          <ol class="list-decimal list-inside space-y-2 text-slate-700 text-sm font-medium">
             <li>Bermain Game</li>
             <li>Bermain Piano</li>
             <li>Menonton Film</li>
           </ol>
         </article>
 
-        <article class="hobby-box">
-          <h4>Minat Lainnya</h4>
-          <p class="desc">Hal-hal lain yang saya nikmati.</p>
-          <ul>
+        <article class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+          <h4 class="text-lg font-bold text-sky-600">Minat Lainnya</h4>
+          <p class="text-xs text-slate-500 mt-1 mb-4">Hal-hal lain yang saya nikmati.</p>
+          <ul class="list-disc list-inside space-y-2 text-slate-700 text-sm font-medium">
             <li>Memasak</li>
             <li>Membaca</li>
             <li>Belajar</li>
@@ -98,31 +119,36 @@
       </div>
     </section>
 
-    <section class="section-block" aria-labelledby="academic-heading">
-      <h3 id="academic-heading">Informasi Akademik</h3>
-      <div class="table-wrap">
-        <table class="academic-table">
-          <caption>Indeks Prestasi Semester, Tahun Akademik 2025/2026</caption>
-          <thead>
+    <!-- Bagian 4: Informasi Akademik (Tabel Responsif) -->
+    <section aria-labelledby="academic-heading" class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-200 space-y-4">
+      <h3 id="academic-heading" class="text-xl font-bold text-slate-900">
+        Informasi Akademik
+      </h3>
+      <div class="overflow-x-auto rounded-xl border border-slate-200">
+        <table class="w-full text-left border-collapse text-sm">
+          <caption class="caption-bottom text-xs text-slate-500 py-3 bg-slate-50 border-t border-slate-200">
+            Indeks Prestasi Semester, Tahun Akademik 2025/2026
+          </caption>
+          <thead class="bg-slate-900 text-white uppercase text-xs tracking-wider">
             <tr>
-              <th scope="col">No</th>
-              <th scope="col">Semester</th>
-              <th scope="col">Tahun Akademik</th>
-              <th scope="col">IPK / GPA</th>
+              <th scope="col" class="py-3.5 px-4">No</th>
+              <th scope="col" class="py-3.5 px-4">Semester</th>
+              <th scope="col" class="py-3.5 px-4">Tahun Akademik</th>
+              <th scope="col" class="py-3.5 px-4">IPK / GPA</th>
             </tr>
           </thead>
-          <tbody>
-            <tr>
-              <td>1</td>
-              <td>Ganjil (Semester 1)</td>
-              <td>2025/2026</td>
-              <td>3.82</td>
+          <tbody class="divide-y divide-slate-200">
+            <tr class="hover:bg-sky-50 transition">
+              <td class="py-3 px-4 font-medium">1</td>
+              <td class="py-3 px-4">Ganjil (Semester 1)</td>
+              <td class="py-3 px-4">2025/2026</td>
+              <td class="py-3 px-4 font-bold text-sky-600">3.82</td>
             </tr>
-            <tr>
-              <td>2</td>
-              <td>Genap (Semester 2)</td>
-              <td>2025/2026</td>
-              <td>3.72</td>
+            <tr class="hover:bg-sky-50 transition">
+              <td class="py-3 px-4 font-medium">2</td>
+              <td class="py-3 px-4">Genap (Semester 2)</td>
+              <td class="py-3 px-4">2025/2026</td>
+              <td class="py-3 px-4 font-bold text-sky-600">3.72</td>
             </tr>
           </tbody>
         </table>
@@ -130,7 +156,8 @@
     </section>
   </main>
 
-  <footer>
+  <!-- Footer (Konsisten dengan index.html) -->
+  <footer class="bg-slate-900 text-slate-400 text-center py-6 text-sm mt-12">
     <p>&copy; 2026 Joshua Folwer Raynaldo Naibaho | NIM 2582013 | Sistem Informasi</p>
   </footer>
 
