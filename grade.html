@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade System - Joshua Naibaho</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3, .font-editorial {
+            font-family: 'Newsreader', serif;
+        }
+    </style>
+</head>
+<body class="bg-[#FAF9F6] text-[#141413] flex flex-col min-h-screen">
+
+    <header class="border-b border-[#E5E4DF] bg-[#FAF9F6] sticky top-0 z-10">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="font-editorial text-xl font-medium">Joshua Naibaho</a>
+
+            <nav class="hidden md:flex items-center gap-6 text-sm text-[#5C5A55]">
+                <a href="index.html" class="hover:text-[#141413]">Home</a>
+                <a href="about.html" class="hover:text-[#141413]">About</a>
+                <a href="portofolio.html" class="hover:text-[#141413]">Portfolio</a>
+                <a href="grade.html" class="text-[#141413] font-medium">Grade System</a>
+                <a href="registration.html" class="bg-[#141413] text-[#FAF9F6] px-4 py-2 rounded-lg hover:bg-[#2c2c2a]">Register</a>
+                <button type="button" data-theme-toggle class="border border-[#E5E4DF] px-3 py-1.5 rounded-lg text-sm hover:bg-[#F2F0E9]" aria-label="Toggle dark mode" aria-pressed="false">Dark</button>
+            </nav>
+
+            <div class="flex items-center gap-2 md:hidden">
+                <button type="button" data-theme-toggle class="border border-[#E5E4DF] px-3 py-1.5 rounded-lg text-sm hover:bg-[#F2F0E9]" aria-label="Toggle dark mode" aria-pressed="false">Dark</button>
+                <button id="mobile-menu-btn" class="border border-[#E5E4DF] px-3 py-1.5 rounded-lg text-sm">
+                    Menu
+                </button>
+            </div>
+        </div>
+
+        <nav id="mobile-menu" class="hidden md:hidden border-t border-[#E5E4DF] px-6 py-4 space-y-3 text-sm bg-[#FAF9F6]">
+            <a href="index.html" class="block text-[#5C5A55]">Home</a>
+            <a href="about.html" class="block text-[#5C5A55]">About</a>
+            <a href="portofolio.html" class="block text-[#5C5A55]">Portfolio</a>
+            <a href="grade.html" class="block font-medium text-[#141413]">Grade System</a>
+            <a href="registration.html" class="block text-[#D97757] font-medium">Register</a>
+        </nav>
+    </header>
+
+    <main class="flex-1">
+        <section class="max-w-5xl mx-auto px-6 py-16">
+            <p class="text-sm text-[#D97757] font-medium mb-2">Academic Tool</p>
+            <h1 class="text-4xl md:text-5xl font-medium mb-3">Student Grade Management System</h1>
+            <p class="text-[#5C5A55] mb-10">Odd semester - Academic year 2026/2027</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+
+                <div class="bg-white border border-[#E5E4DF] rounded-2xl p-6 md:p-8">
+                    <h2 class="text-2xl font-medium mb-6">Input Student Scores</h2>
+
+                    <form id="gradeForm" class="space-y-4" novalidate>
+                        <div>
+                            <label for="studentName" class="block text-sm font-medium mb-1.5">Student Name</label>
+                            <input type="text" id="studentName" placeholder="Enter Student Name" required
+                                class="w-full bg-[#FAF9F6] border border-[#E5E4DF] rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#141413]">
+                        </div>
+
+                        <div>
+                            <label for="nim" class="block text-sm font-medium mb-1.5">NIM</label>
+                            <input type="text" id="nim" placeholder="Enter Student NIM" required
+                                class="w-full bg-[#FAF9F6] border border-[#E5E4DF] rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#141413]">
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-1">
+                            <div>
+                                <label for="task1" class="block text-sm font-medium mb-1.5">Assignment - 1</label>
+                                <input type="number" id="task1" min="0" max="100" step="any" placeholder="0 - 100" required
+                                    class="w-full bg-[#FAF9F6] border border-[#E5E4DF] rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#141413]">
+                            </div>
+
+                            <div>
+                                <label for="task2" class="block text-sm font-medium mb-1.5">Assignment - 2</label>
+                                <input type="number" id="task2" min="0" max="100" step="any" placeholder="0 - 100" required
+                                    class="w-full bg-[#FAF9F6] border border-[#E5E4DF] rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#141413]">
+                            </div>
+
+                            <div>
+                                <label for="task3" class="block text-sm font-medium mb-1.5">Assignment - 3</label>
+                                <input type="number" id="task3" min="0" max="100" step="any" placeholder="0 - 100" required
+                                    class="w-full bg-[#FAF9F6] border border-[#E5E4DF] rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#141413]">
+                            </div>
+                        </div>
+
+                        <div class="flex flex-wrap gap-3 pt-3">
+                            <button type="submit" class="bg-[#141413] text-[#FAF9F6] px-5 py-2.5 rounded-lg text-sm font-medium hover:bg-[#2c2c2a]">
+                                Calculate Grade
+                            </button>
+                            <button type="reset" class="bg-white border border-[#E5E4DF] text-[#141413] px-5 py-2.5 rounded-lg text-sm font-medium hover:bg-[#F2F0E9]">
+                                RESET
+                            </button>
+                        </div>
+                    </form>
+
+                    <p id="feedback" role="status" aria-live="polite" class="mt-4 text-sm font-medium text-[#D97757]"></p>
+                </div>
+
+                <div class="space-y-6">
+                    <section id="report" class="hidden bg-[#F2F0E9] border border-[#E5E4DF] rounded-2xl p-6 md:p-8">
+                        <p class="text-xs font-medium text-[#D97757] uppercase tracking-wider mb-3">Grade Result</p>
+                        <div class="space-y-2 text-sm">
+                            <p id="resultName" class="text-lg font-medium text-[#141413]"></p>
+                            <p id="resultNIM" class="text-[#5C5A55]"></p>
+                            <div class="border-t border-[#E5E4DF] my-3 pt-3 space-y-1.5">
+                                <p id="resultAverage" class="text-[#141413]"></p>
+                                <p id="resultGrade" class="text-[#141413] font-medium"></p>
+                                <p id="resultPoint" class="text-[#141413]"></p>
+                            </div>
+                        </div>
+                </section>
+
+                <section class="bg-white border border-[#E5E4DF] rounded-2xl p-6 md:p-8">
+                    <h2 class="text-2xl font-medium mb-4">Grade Calculate History</h2>
+                    <ul id="history" class="space-y-2.5 text-sm text-[#5C5A55] list-disc pl-5"></ul>
+                </section>
+            </div>
+
+        </div>
+    </section>
+</main>
+
+<footer class="border-t border-[#E5E4DF] py-6 text-sm text-[#5C5A55]">
+    <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+        <p>&copy; 2026 Joshua Naibaho</p>
+        <div class="flex gap-5">
+            <a href="about.html" class="hover:text-[#141413]">About</a>
+            <a href="portofolio.html" class="hover:text-[#141413]">Portfolio</a>
+            <a href="grade.html" class="hover:text-[#141413]">Grade System</a>
+            <a href="registration.html" class="hover:text-[#141413]">Register</a>
+        </div>
+    </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>

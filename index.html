@@ -1,93 +1,145 @@
 <!DOCTYPE html>
-<html lang="id">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Website pribadi Joshua Folwer Raynaldo Naibaho, mahasiswa Sistem Informasi.">
-  <title>Home - Joshua Folwer Raynaldo Naibaho</title>
-  <!-- Menggunakan Tailwind v4 Browser Script untuk latihan cepat -->
-  <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
-</head>
-<body class="bg-slate-50 text-slate-800 flex flex-col min-h-screen font-sans">
+<html lang="en" class="scroll-smooth">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Home Joshua Naibaho</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="assets/css/dark-mode.css">
+        <style>
+            body {
+                font-family: 'Inter', sans-serif;
+            }
+            h1, h2, h3, .font-editorial {
+                font-family: 'Newsreader', serif;
+            }
+        </style>
+    </head>
+    <body class="bg-[#FAF9F6] text-[#141413] flex flex-col min-h-screen">
 
-  <!-- A. Header & Navigation -->
-  <header class="bg-slate-900 text-white shadow-md">
-    <div class="max-w-6xl mx-auto px-6 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
-      <h1 class="text-xl font-bold tracking-tight text-sky-400">
-        Joshua Folwer Raynaldo Naibaho
-      </h1>
-      <nav>
-        <ul class="flex flex-wrap justify-center gap-6 text-sm font-medium">
-          <li><a href="index.html" class="text-sky-400 border-b-2 border-sky-400 pb-1">Home</a></li>
-          <li><a href="biodata.html" class="text-slate-300 hover:text-white transition">Biodata</a></li>
-          <li><a href="myHoliday.html" class="text-slate-300 hover:text-white transition">My Holiday</a></li>
-          <li><a href="contact.html" class="text-slate-300 hover:text-white transition">Contact Me</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+        <header class="border-b border-[#E5E4DF] bg-[#FAF9F6] sticky top-0 z-10">
+            <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+                <a href="index.html" class="font-editorial text-xl font-medium">Joshua Naibaho</a>
 
-  <!-- B. Main & Hero Section -->
-  <main class="flex-grow max-w-6xl mx-auto px-6 py-12 space-y-16">
-    <section class="flex flex-col-reverse md:flex-row items-center justify-between gap-10 bg-white p-8 md:p-12 rounded-2xl shadow-sm border border-slate-200">
-      <div class="flex-1 space-y-4 text-center md:text-left">
-        <p class="text-sm font-semibold uppercase tracking-wider text-sky-600">
-          Selamat datang di website saya
-        </p>
-        <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 leading-tight">
-          Halo, saya Joshua Folwer Raynaldo Naibaho
-        </h2>
-        <p class="text-slate-600 leading-relaxed">
-          Saya mahasiswa Sistem Informasi yang tertarik pada pemrograman,
-          basis data, dan pengembangan web. Di website ini kamu bisa mengenal
-          lebih jauh tentang latar belakang saya, melihat pengalaman liburan
-          saya, dan menghubungi saya.
-        </p>
-        <div class="pt-4 flex flex-wrap justify-center md:justify-start gap-4">
-          <a href="biodata.html" class="bg-sky-600 hover:bg-sky-700 text-white font-semibold px-6 py-3 rounded-lg shadow-sm transition">
-            Lihat Biodata
-          </a>
-          <a href="contact.html" class="border-2 border-sky-600 text-sky-600 hover:bg-sky-50 font-semibold px-6 py-3 rounded-lg transition">
-            Hubungi Saya
-          </a>
-        </div>
-      </div>
+                <nav class="hidden md:flex items-center gap-6 text-sm text-[#5C5A55]">
+                    <a href="index.html" class="text-[#141413] font-medium">Home</a>
+                    <a href="about.html" class="hover:text-[#141413]">About</a>
+                    <a href="portofolio.html" class="hover:text-[a#141413]">Portofolio</a>
+                    <a href="grade.html" class="hover:text-[a#141413]">Grade System</a>
+                    <a href="registration.html" class="bg-[#141413] text-[#FAF9F6] px-4 py-2 rounded-lg hover:bg-[#2c2c2a]">Register</a>
+                    <button type="button" data-theme-toggle class="border border-[#E5E4DF] px-3 py-1.5 rounded-lg text-sm hover:bg-[#F2F0E9]" aria-label="Toggle dark mode" aria-pressed="false">Dark</button>
+                </nav>
 
-      <div class="w-48 h-48 md:w-64 md:h-64 shrink-0">
-        <img src="Profil.png" alt="Foto Joshua Folwer Raynaldo Naibaho" class="w-full h-full object-cover rounded-full border-4 border-sky-100 shadow-lg">
-      </div>
-    </section>
+                <div class="flex items-center gap-2 md:hidden">
+                    <button type="button" data-theme-toggle class="border border-[#E5E4DF] px-3 py-1.5 rounded-lg text-sm hover:bg-[#F2F0E9]" aria-label="Toggle dark mode" aria-pressed="false">Dark</button>
+                    <button id="mobile-menu-btn" class="border border-[#E5E4DF] px-3 py-1.5 rounded-lg text-sm">
+                        Menu
+                    </button>
+                </div>
+            </div>
 
-    <!-- Highlights Section -->
-    <section class="space-y-6">
-      <h3 class="text-2xl font-bold text-slate-900 text-center">Jelajahi Website Ini</h3>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <article class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 hover:shadow-md hover:-translate-y-1 transition">
-          <h4 class="text-lg font-bold text-sky-600 mb-2">Biodata</h4>
-          <p class="text-slate-600 text-sm leading-relaxed">
-            Informasi pribadi, latar belakang akademik, hobi, dan minat saya.
-          </p>
-        </article>
-        <article class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 hover:shadow-md hover:-translate-y-1 transition">
-          <h4 class="text-lg font-bold text-sky-600 mb-2">My Holiday</h4>
-          <p class="text-slate-600 text-sm leading-relaxed">
-            Tugas pertama Web 1 yang sudah di upgrade lebih baik tentang Liburan setelah semester 2.
-          </p>
-        </article>
-        <article class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 hover:shadow-md hover:-translate-y-1 transition">
-          <h4 class="text-lg font-bold text-sky-600 mb-2">Contact Me</h4>
-          <p class="text-slate-600 text-sm leading-relaxed">
-            Kirim pesan atau terhubung dengan saya lewat email dan media sosial.
-          </p>
-        </article>
-      </div>
-    </section>
-  </main>
+            <nav id="mobile-menu" class="hidden md:hidden border-t border-t border[#E5E4DF] px-6 py-4 space-y-3 text-sm bg-[#FAF9F6]">
+                <a href="index.html" class="block font-medium text-[#141413]">Home</a>
+                <a href="about.html" class="block text-[#5C5A55]">About</a>
+                <a href="portofolio.html" class="block text-[#5C5A55]">Portofoilio</a>
+                <a href="grade.html" class="block text-[#5C5A55]">Grade System</a>
+                <a href="registration.html" class="block text-[#5C5A55]">Register</a>
+            </nav>
+        </header>
 
-  <!-- F. Footer -->
-  <footer class="bg-slate-900 text-slate-400 text-center py-6 text-sm">
-    <p>&copy; 2026 Joshua Folwer Raynaldo Naibaho | NIM 2582013 | Sistem Informasi</p>
-  </footer>
+        <main class="flex-1">
+            <section class="max-w-5xl mx-auto px-6 py-16 md:py-24">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <p class="text-sm text-[#D97757] font-medium mb-3">Information System Student - UNAI</p>
+                        <h1 class="text-4xl md:text-5xl font-medium leading-tight mb-5">
+                            Hi, I'm Joshua Naibaho. This my personal website for my project.
+                        </h1>
+                        <p class="text-[#5C5A55] leading-relaxed mb-8">
+                            I am and undergraduate student in UNAI, i'am intrested in front-end web development and also data analyst. 
+                            Currently learning how to create responsive layouts and interactive web apps using HTML, Tailwind CSS, and JavaScript. 
+                            But also learning backend with reactjs, database with MySQL and PostgreSQL and visualization with Teblau and Power BI.
+                        </p>
 
-</body>
+                        <div class="flex flex-wrap gap-3">
+                            <a href="portofolio.html" class="bg-[#141413] text-[#FAF9F6] px-5 py-2.5 rounded-lg text-sm font-medium hover:bg-[#2c2c2a]">
+                                View Portoflio
+                            </a>
+                            <a href="about.html" class="bg-white border border-[#E5E4DF] text-[#141413] px-5 py-2.5 rounded-lg text-sm font-medium hover:bg-[#F2F0E9]">
+                                About Me
+                            </a> 
+                        </div>
+                    </div>
+
+                    <div class="bg-[#F2F0E9] p-3 rounded-2xl border border-[#E5E4DF]">
+                        <img src="assets/images/LinkedinPhoto.jpeg" alt="Photo Joshua Naibaho" class="w-full h-96 object-cover rounded-xl">
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-[#F2F0E9] border-t border-[#E5E4DF] py-16">
+                <div class="max-w-5xl mx-auto px-6">
+                    <h2 class="text-3xl font-medium mb-2">What I Focus On</h2>
+                    <p class="text-[#5C5A55] text-sm mb-10">A quick look at the skills and topics I am currently working on.</p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="bg-white border border-[#E5E4DF] rounded-xl p-6">
+                            <h3 class="text-xl font-medium mb-2">Web Development</h3>
+                            <p class="text-sm text-[#5C5A55] leading-relaxed">
+                                Creating multi-page websites with semantic HTML5 and responsive layouts using Tailwind CSS.
+                            </p>
+                        </div>
+
+                        <div class="bg-white border border-[#E5E4DF] rounded-xl p-6">
+                            <h3 class="text-xl font-medium mb-2">JavaScript & DOM</h3>
+                            <p class="text-sm text-[#5C5A55] leading-relaxed">
+                                Building interactive features like form validation, calculators, and dynamic content without frameworks.
+                            </p>
+                        </div>
+
+                        <div class="bg-white border border-[#E5E4DF] rounded-xl p-6">
+                            <h3 class="text-xl font-medium mb-2">UI Design</h3>
+                            <p class="text-sm text-[#5C5A55] leading-relaxed">
+                                Focusing on clean typography, readable spacing, and consistent visual hierarchy across devices.
+                            </p>    
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="max-w-5xl mx-auto px-6 py-16">
+                <div class="bg-[#141413] text-[#FAF9F6] rounded-2xl p-8 md:p-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+                    <div>
+                        <h2 class="text-2xl md:text-3xl font-medium mb-2">Interactive Web Tools</h2>
+                        <p class="text-sm text-gray-300">
+                            Check out the UNAI Grade Calculator and Student Registration Form built for this project.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-3">
+                        <a href="grade.html" class="bg-[#D97757] text-white px-5 py-2.5 rounded-lg text-sm font-medium hover:bg-[#c26344]">
+                            Grade System
+                        </a>
+                        <a href="registration.html" class="border border-gray-600 text-[#FAF9F6] px-5 py-2.5 rounded-lg text-sm font-medium hover:bg-white/10">
+                            Registration
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="border-t border-[#E5E4DF] py-6 text-sm text-[#5C5A55]">
+            <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+                <p>&copy; 2026 Joshua Naibaho</p>
+                <div class="flex gap-5">
+                    <a href="about.html" class="hover:text-[#141413]">About</a>
+                    <a href="portofolio.html" class="hover:text-[#141413]">Portfolio</a>
+                    <a href="grade.html" class="hover:text-[#141413]">Grade System</a>
+                    <a href="registration.html" class="hover:text-[#141413]">Register</a>
+                </div>
+            </div>
+        </footer>
+
+        <script src="assets/js/main.js"></script>
+    </body>
 </html>
