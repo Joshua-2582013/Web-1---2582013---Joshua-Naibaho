@@ -13,11 +13,11 @@ const agreeInput = document.getElementById("agree");
 
 function showError(inputEl, errorId, message) {
     const errorEl = document.getElementById(errorId);
-    erorEl.textContent = message;
+    errorEl.textContent = message;
     errorEl.classList.remove("hidden");
     if (inputEl && inputEl.type !== "checkbox") {
         inputEl.classList.add("border-red-500");
-        inputEl.classList.remove("border-[#E5E4DF]");
+        inputEl.classList.remove("border-[#E0DDD4]");
     }
 }
 
@@ -27,7 +27,7 @@ function clearError(inputEl, errorId) {
     errorEl.classList.add("hidden");
     if (inputEl && inputEl.type !== "checkbox") {
         inputEl.classList.remove("border-red-500");
-        inputEl.classList.add("border-[#E5E4DF]");
+        inputEl.classList.add("border-[#E0DDD4]");
     }
 }
 

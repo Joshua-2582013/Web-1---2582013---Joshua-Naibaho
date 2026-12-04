@@ -1,56 +1,56 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio - Joshua Naibaho</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/dark-mode.css">
     <style>
         body {
-            font-family: 'Inter', sans-serif;
+            font-family: 'Plus Jakarta Sans', sans-serif;
         }
         h1, h2, h3, .font-editorial {
-            font-family: 'Newsreader', serif;
+            font-family: 'Lora', serif;
         }
     </style>
 </head>
-<body class="bg-[#FAF9F6] text-[#141413] flex flex-col min-h-screen">
+<body class="bg-[#F7F6F2] text-[#1B1C1A] flex flex-col min-h-screen">
 
-    <header class="border-b border-[#E5E4DF] bg-[#FAF9F6] sticky top-0 z-10">
+    <header class="border-b border-[#E0DDD4] bg-[#F7F6F2] sticky top-0 z-10">
         <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
             <a href="index.html" class="font-editorial text-xl font-medium">Joshua Naibaho</a>
 
             <nav class="hidden md:flex items-center gap-6 text-sm text-[#5C5A55]">
-                <a href="index.html" class="hover:text-[#141413]">Home</a>
-                <a href="about.html" class="hover:text-[#141413]">About</a>
-                <a href="portfolio.html" class="text-[#141413] font-medium">Portfolio</a>
-                <a href="grade.html" class="hover:text-[#141413]">Grade System</a>
-                <a href="registration.html" class="bg-[#141413] text-[#FAF9F6] px-4 py-2 rounded-lg hover:bg-[#2c2c2a]">Register</a>
-                <button type="button" data-theme-toggle class="border border-[#E5E4DF] px-3 py-1.5 rounded-lg text-sm hover:bg-[#F2F0E9]" aria-label="Toggle dark mode" aria-pressed="false">Dark</button>
+                <a href="index.html" class="hover:text-[#1B1C1A]">Home</a>
+                <a href="about.html" class="hover:text-[#1B1C1A]">About</a>
+                <a href="portfolio.html" class="text-[#1B1C1A] font-medium">Portfolio</a>
+                <a href="grade.html" class="hover:text-[#1B1C1A]">Grade System</a>
+                <a href="registration.html" class="bg-[#1B1C1A] text-[#F7F6F2] px-4 py-2 rounded-lg hover:bg-[#2E302C]">Register</a>
+                <button type="button" data-theme-toggle class="border border-[#E0DDD4] px-3 py-1.5 rounded-lg text-sm hover:bg-[#ECEAE2]" aria-label="Toggle dark mode" aria-pressed="false">Dark</button>
             </nav>
 
             <div class="flex items-center gap-2 md:hidden">
-                <button type="button" data-theme-toggle class="border border-[#E5E4DF] px-3 py-1.5 rounded-lg text-sm hover:bg-[#F2F0E9]" aria-label="Toggle dark mode" aria-pressed="false">Dark</button>
-                <button id="mobile-menu-btn" class="border border-[#E5E4DF] px-3 py-1.5 rounded-lg text-sm">
+                <button type="button" data-theme-toggle class="border border-[#E0DDD4] px-3 py-1.5 rounded-lg text-sm hover:bg-[#ECEAE2]" aria-label="Toggle dark mode" aria-pressed="false">Dark</button>
+                <button id="mobile-menu-btn" class="border border-[#E0DDD4] px-3 py-1.5 rounded-lg text-sm">
                     Menu
                 </button>
             </div>
         </div>
 
-        <nav id="mobile-menu" class="hidden md:hidden border-t border-[#E5E4DF] px-6 py-4 space-y-3 text-sm bg-[#FAF9F6]">
+        <nav id="mobile-menu" class="hidden md:hidden border-t border-[#E0DDD4] px-6 py-4 space-y-3 text-sm bg-[#F7F6F2]">
             <a href="index.html" class="block text-[#5C5A55]">Home</a>
             <a href="about.html" class="block text-[#5C5A55]">About</a>
-            <a href="portfolio.html" class="block font-medium text-[#141413]">Portfolio</a>
+            <a href="portfolio.html" class="block font-medium text-[#1B1C1A]">Portfolio</a>
             <a href="grade.html" class="block text-[#5C5A55]">Grade System</a>
-            <a href="registration.html" class="block text-[#D97757] font-medium">Register</a>
+            <a href="registration.html" class="block text-[#2C5E4F] font-medium">Register</a>
         </nav>
     </header>
 
     <main class="flex-1">
         <section class="max-w-5xl mx-auto px-6 py-16">
-            <p class="text-sm text-[#D97757] font-medium mb-2">Project Portfolio</p>
+            <p class="text-sm text-[#2C5E4F] font-medium mb-2">Project Portfolio</p>
             <h1 class="text-4xl md:text-5xl font-medium mb-4">Selected Works &amp; Projects</h1>
             <p class="text-[#5C5A55] max-w-2xl mb-12 leading-relaxed">
                 A collection of web development, data analysis, and object-oriented programming projects I have built during my studies.
@@ -58,13 +58,13 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
 
-                <article class="bg-white border border-[#E5E4DF] rounded-2xl overflow-hidden flex flex-col">
-                    <img src="assets/images/Covid analysis.png" alt="Tableau dashboard showing COVID-19 data analysis" class="w-full h-52 object-cover border-b border-[#E5E4DF]">
+                <article class="bg-white border border-[#E0DDD4] rounded-2xl overflow-hidden flex flex-col">
+                    <img src="assets/images/Covid analysis.png" alt="Tableau dashboard showing COVID-19 data analysis" class="w-full h-52 object-cover border-b border-[#E0DDD4]">
                     
                     <div class="p-6 flex-1 flex flex-col justify-between">
                         <div>
                             <div class="flex items-center justify-between gap-2 mb-3">
-                                <span class="text-xs font-medium text-[#D97757] bg-[#F2F0E9] px-2.5 py-1 rounded-md">Individual Project</span>
+                                <span class="text-xs font-medium text-[#2C5E4F] bg-[#ECEAE2] px-2.5 py-1 rounded-md">Individual Project</span>
                                 <span class="text-xs text-[#5C5A55]">2026</span>
                             </div>
 
@@ -73,33 +73,33 @@
                                 An exploratory data analysis project examining COVID-19 case trends, recovery rates, and regional distributions to turn raw public datasets into readable visual insights.
                             </p>
 
-                            <p class="text-sm text-[#141413] mb-4">
+                            <p class="text-sm text-[#1B1C1A] mb-4">
                                 <span class="font-medium">My Role:</span> Cleaned and queried the dataset, calculated key metrics, and designed the interactive dashboard in Tableau.
                             </p>
                         </div>
 
                         <div>
                             <div class="flex flex-wrap gap-2 text-xs mb-5">
-                                <span class="bg-[#F2F0E9] px-2.5 py-1 rounded-md">Tableau</span>
-                                <span class="bg-[#F2F0E9] px-2.5 py-1 rounded-md">PostgreSQL</span>
-                                <span class="bg-[#F2F0E9] px-2.5 py-1 rounded-md">Excel</span>
-                                <span class="bg-[#F2F0E9] px-2.5 py-1 rounded-md">Data Analysis</span>
+                                <span class="bg-[#ECEAE2] px-2.5 py-1 rounded-md">Tableau</span>
+                                <span class="bg-[#ECEAE2] px-2.5 py-1 rounded-md">PostgreSQL</span>
+                                <span class="bg-[#ECEAE2] px-2.5 py-1 rounded-md">Excel</span>
+                                <span class="bg-[#ECEAE2] px-2.5 py-1 rounded-md">Data Analysis</span>
                             </div>
 
-                        <div class="flex gap-4 text-sm font-medium border-t border-[#E5E4DF] pt-4">
-                            <a href="https://github.com/joshnaibaho294-svg/covid19-data-analysis" target="_blank" class="text-[#141413] hover:text-[#D97757]">GitHub Repo &rarr;</a>
+                        <div class="flex gap-4 text-sm font-medium border-t border-[#E0DDD4] pt-4">
+                            <a href="https://github.com/joshnaibaho294-svg/covid19-data-analysis" target="_blank" class="text-[#1B1C1A] hover:text-[#2C5E4F]">GitHub Repo &rarr;</a>
                         </div>
                     </div>
                 </div>
             </article>
 
-            <article class="bg-white border border-[#E5E4DF] rounded-2xl overflow-hidden flex flex-col">
-                <img src="assets/images/TokoBuku-SOLID.png"" alt="Java Bookstore System using SOLID principles" class="w-full h-52 object-cover border-b border-[#E5E4DF]">
+            <article class="bg-white border border-[#E0DDD4] rounded-2xl overflow-hidden flex flex-col">
+                <img src="assets/images/TokoBuku-SOLID.png"" alt="Java Bookstore System using SOLID principles" class="w-full h-52 object-cover border-b border-[#E0DDD4]">
         
                 <div class="p-6 flex-1 flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between gap-2 mb-3">
-                            <span class="text-xs font-medium text-[#D97757] bg-[#F2F0E9] px-2.5 py-1 rounded-md">Individual Project</span>
+                            <span class="text-xs font-medium text-[#2C5E4F] bg-[#ECEAE2] px-2.5 py-1 rounded-md">Individual Project</span>
                             <span class="text-xs text-[#5C5A55]">2026</span>
                         </div>
 
@@ -108,32 +108,32 @@
                             A Java-based bookstore management application built to handle book inventory, customer orders, and transactions with a clean, modular structure.
                         </p>
 
-                        <p class="text-sm text-[#141413] mb-4">
+                        <p class="text-sm text-[#1B1C1A] mb-4">
                             <span class="font-medium">My Role:</span> Designed the classes, interfaces, and service logic in Java following all five SOLID principles.
                         </p>
                     </div>
 
                     <div>
                         <div class="flex flex-wrap gap-2 text-xs mb-5">
-                            <span class="bg-[#F2F0E9] px-2.5 py-1 rounded-md">Java</span>
-                            <span class="bg-[#F2F0E9] px-2.5 py-1 rounded-md">OOP</span>
-                            <span class="bg-[#F2F0E9] px-2.5 py-1 rounded-md">SOLID Principles</span>
+                            <span class="bg-[#ECEAE2] px-2.5 py-1 rounded-md">Java</span>
+                            <span class="bg-[#ECEAE2] px-2.5 py-1 rounded-md">OOP</span>
+                            <span class="bg-[#ECEAE2] px-2.5 py-1 rounded-md">SOLID Principles</span>
                         </div>
 
-                    <div class="flex gap-4 text-sm font-medium border-t border-[#E5E4DF] pt-4">
-                        <a href="https://github.com/Joshua-2582013/pbo-2582013-tugas-refactor-tokobuku" target="_blank" class="text-[#141413] hover:text-[#D97757]">GitHub Repo &rarr;</a>
+                    <div class="flex gap-4 text-sm font-medium border-t border-[#E0DDD4] pt-4">
+                        <a href="https://github.com/Joshua-2582013/pbo-2582013-tugas-refactor-tokobuku" target="_blank" class="text-[#1B1C1A] hover:text-[#2C5E4F]">GitHub Repo &rarr;</a>
                     </div>
                 </div>
             </div>
         </article>
 
-        <article class="bg-white border border-[#E5E4DF] rounded-2xl overflow-hidden flex flex-col">
-            <img src="assets/images/Mid-Website-Project.png" alt="Mid-Semester Personal Website built with plain CSS" class="w-full h-52 object-cover border-b border-[#E5E4DF]">
+        <article class="bg-white border border-[#E0DDD4] rounded-2xl overflow-hidden flex flex-col">
+            <img src="assets/images/Mid-Website-Project.png" alt="Mid-Semester Personal Website built with plain CSS" class="w-full h-52 object-cover border-b border-[#E0DDD4]">
         
             <div class="p-6 flex-1 flex flex-col justify-between">
                 <div>
                     <div class="flex items-center justify-between gap-2 mb-3">
-                        <span class="text-xs font-medium text-[#D97757] bg-[#F2F0E9] px-2.5 py-1 rounded-md">Individual Project</span>
+                        <span class="text-xs font-medium text-[#2C5E4F] bg-[#ECEAE2] px-2.5 py-1 rounded-md">Individual Project</span>
                         <span class="text-xs text-[#5C5A55]">2026</span>
                     </div>
 
@@ -142,32 +142,32 @@
                         My initial multi-page personal portfolio developed for the Web Programming I mid-semester exam using pure HTML and standard CSS prior to redesigning with Tailwind CSS.
                     </p>
 
-                    <p class="text-sm text-[#141413] mb-4">
+                    <p class="text-sm text-[#1B1C1A] mb-4">
                         <span class="font-medium">My Role:</span> Built the entire page structure, custom CSS stylesheets, and layout from scratch.
                     </p>
                 </div>
 
                 <div>
                     <div class="flex flex-wrap gap-2 text-xs mb-5">
-                        <span class="bg-[#F2F0E9] px-2.5 py-1 rounded-md">HTML5</span>
-                        <span class="bg-[#F2F0E9] px-2.5 py-1 rounded-md">CSS3</span>
-                        <span class="bg-[#F2F0E9] px-2.5 py-1 rounded-md">Manual Styling</span>
+                        <span class="bg-[#ECEAE2] px-2.5 py-1 rounded-md">HTML5</span>
+                        <span class="bg-[#ECEAE2] px-2.5 py-1 rounded-md">CSS3</span>
+                        <span class="bg-[#ECEAE2] px-2.5 py-1 rounded-md">Manual Styling</span>
                     </div>
 
-                    <div class="flex gap-4 text-sm font-medium border-t border-[#E5E4DF] pt-4">
-                        <a href="https://github.com/joshnaibaho294-svg/my-old-website-in-collage-github-account" target="_blank" class="text-[#141413] hover:text-[#D97757]">GitHub Repo &rarr;</a>
+                    <div class="flex gap-4 text-sm font-medium border-t border-[#E0DDD4] pt-4">
+                        <a href="https://github.com/joshnaibaho294-svg/my-old-website-in-collage-github-account" target="_blank" class="text-[#1B1C1A] hover:text-[#2C5E4F]">GitHub Repo &rarr;</a>
                     </div>
                 </div>
             </div>
         </article>
 
-        <article class="bg-white border border-[#E5E4DF] rounded-2xl overflow-hidden flex flex-col">
-            <img src="assets/images/Java-Calculator.png" alt="JavaScript Calculator interface" class="w-full h-52 object-cover border-b border-[#E5E4DF]">
+        <article class="bg-white border border-[#E0DDD4] rounded-2xl overflow-hidden flex flex-col">
+            <img src="assets/images/Java-Calculator.png" alt="JavaScript Calculator interface" class="w-full h-52 object-cover border-b border-[#E0DDD4]">
 
             <div class="p-6 flex-1 flex flex-col justify-between">
                 <div>
                     <div class="flex items-center justify-between gap-2 mb-3">
-                        <span class="text-xs font-medium text-[#D97757] bg-[#F2F0E9] px-2.5 py-1 rounded-md">Individual Project</span>
+                        <span class="text-xs font-medium text-[#2C5E4F] bg-[#ECEAE2] px-2.5 py-1 rounded-md">Individual Project</span>
                         <span class="text-xs text-[#5C5A55]">2026</span>
                     </div>
 
@@ -176,32 +176,32 @@
                         A browser-based calculator supporting standard arithmetic operations, clear/delete functions, and keyboard-friendly button interactions.
                     </p>
 
-                    <p class="text-sm text-[#141413] mb-4">
+                    <p class="text-sm text-[#1B1C1A] mb-4">
                         <span class="font-medium">My Role:</span> Built the UI layout and wrote the event listeners and calculation logic using Vanilla JavaScript.
                     </p>
                 </div>
 
                 <div>
                     <div class="flex flex-wrap gap-2 text-xs mb-5">
-                        <span class="bg-[#F2F0E9] px-2.5 py-1 rounded-md">HTML5</span>
-                        <span class="bg-[#F2F0E9] px-2.5 py-1 rounded-md">CSS3</span>
-                        <span class="bg-[#F2F0E9] px-2.5 py-1 rounded-md">JavaScript</span>
+                        <span class="bg-[#ECEAE2] px-2.5 py-1 rounded-md">HTML5</span>
+                        <span class="bg-[#ECEAE2] px-2.5 py-1 rounded-md">CSS3</span>
+                        <span class="bg-[#ECEAE2] px-2.5 py-1 rounded-md">JavaScript</span>
                     </div>
 
-                    <div class="flex gap-4 text-sm font-medium border-t border-[#E5E4DF] pt-4">
-                        <a href="https://github.com/joshnaibaho294-svg/Java-Calculator" target="_blank" class="text-[#141413] hover:text-[#D97757]">GitHub Repo &rarr;</a>
+                    <div class="flex gap-4 text-sm font-medium border-t border-[#E0DDD4] pt-4">
+                        <a href="https://github.com/joshnaibaho294-svg/Java-Calculator" target="_blank" class="text-[#1B1C1A] hover:text-[#2C5E4F]">GitHub Repo &rarr;</a>
                     </div>
                 </div>
             </div>
         </article>
 
-        <article class="bg-white border border-[#E5E4DF] rounded-2xl overflow-hidden flex flex-col">
-            <img src="assets/images/Student Grading System.png" alt="UNAI Student Grade Management System interface" class="w-full h-52 object-cover border-b border-[#E5E4DF]">
+        <article class="bg-white border border-[#E0DDD4] rounded-2xl overflow-hidden flex flex-col">
+            <img src="assets/images/Student Grading System.png" alt="UNAI Student Grade Management System interface" class="w-full h-52 object-cover border-b border-[#E0DDD4]">
         
             <div class="p-6 flex-1 flex flex-col justify-between">
                 <div>
                     <div class="flex items-center justify-between gap-2 mb-3">
-                        <span class="text-xs font-medium text-[#D97757] bg-[#F2F0E9] px-2.5 py-1 rounded-md">Individual Project</span>
+                        <span class="text-xs font-medium text-[#2C5E4F] bg-[#ECEAE2] px-2.5 py-1 rounded-md">Individual Project</span>
                         <span class="text-xs text-[#5C5A55]">2026</span>
                     </div>
 
@@ -210,33 +210,33 @@
                         A web application that calculates assignment averages and converts scores into official UNAI letter grades and grade points with session history tracking.
                     </p>
 
-                    <p class="text-sm text-[#141413] mb-4">
+                    <p class="text-sm text-[#1B1C1A] mb-4">
                         <span class="font-medium">My Role:</span> Designed the responsive Tailwind CSS interface and implemented the grading logic and DOM manipulation.
                     </p>
                 </div>
 
                 <div>
                     <div class="flex flex-wrap gap-2 text-xs mb-5">
-                        <span class="bg-[#F2F0E9] px-2.5 py-1 rounded-md">HTML5</span>
-                        <span class="bg-[#F2F0E9] px-2.5 py-1 rounded-md">Tailwind CSS</span>
-                        <span class="bg-[#F2F0E9] px-2.5 py-1 rounded-md">JavaScript DOM</span>
+                        <span class="bg-[#ECEAE2] px-2.5 py-1 rounded-md">HTML5</span>
+                        <span class="bg-[#ECEAE2] px-2.5 py-1 rounded-md">Tailwind CSS</span>
+                        <span class="bg-[#ECEAE2] px-2.5 py-1 rounded-md">JavaScript DOM</span>
                     </div>
 
-                    <div class="flex gap-4 text-sm font-medium border-t border-[#E5E4DF] pt-4">
-                        <a href="grade.html" class="text-[#141413] hover:text-[#D97757]">Live Tool &rarr;</a>
-                        <a href="https://github.com/joshnaibaho294-svg/Student-Grade-System-2.0" target="_blank" class="text-[#5C5A55] hover:text-[#141413]">GitHub Repo</a>
+                    <div class="flex gap-4 text-sm font-medium border-t border-[#E0DDD4] pt-4">
+                        <a href="grade.html" class="text-[#1B1C1A] hover:text-[#2C5E4F]">Live Tool &rarr;</a>
+                        <a href="https://github.com/joshnaibaho294-svg/Student-Grade-System-2.0" target="_blank" class="text-[#5C5A55] hover:text-[#1B1C1A]">GitHub Repo</a>
                     </div>
                 </div>
             </div>
         </article>
 
-        <article class="bg-white border border-[#E5E4DF] rounded-2xl overflow-hidden flex flex-col">
-            <img src="assets/images/Student Registration Form.png" alt="Student Registration Form with JavaScript validation" class="w-full h-52 object-cover border-b border-[#E5E4DF]">
+        <article class="bg-white border border-[#E0DDD4] rounded-2xl overflow-hidden flex flex-col">
+            <img src="assets/images/Student Registration Form.png" alt="Student Registration Form with JavaScript validation" class="w-full h-52 object-cover border-b border-[#E0DDD4]">
         
             <div class="p-6 flex-1 flex flex-col justify-between">
                 <div>
                     <div class="flex items-center justify-between gap-2 mb-3">
-                        <span class="text-xs font-medium text-[#D97757] bg-[#F2F0E9] px-2.5 py-1 rounded-md">Individual Project</span>
+                        <span class="text-xs font-medium text-[#2C5E4F] bg-[#ECEAE2] px-2.5 py-1 rounded-md">Individual Project</span>
                         <span class="text-xs text-[#5C5A55]">2026</span>
                     </div>
 
@@ -245,21 +245,21 @@
                         A front-end registration form enforcing strict validation rules for UNAI student IDs, @unai.edu emails, phone numbers, and password complexity.
                     </p>
 
-                    <p class="text-sm text-[#141413] mb-4">
+                    <p class="text-sm text-[#1B1C1A] mb-4">
                         <span class="font-medium">My Role:</span> Built the form UI in Tailwind CSS and wrote custom JavaScript validation with real-time error feedback.
                     </p>
                 </div>
 
                 <div>
                     <div class="flex flex-wrap gap-2 text-xs mb-5">
-                        <span class="bg-[#F2F0E9] px-2.5 py-1 rounded-md">HTML5</span>
-                        <span class="bg-[#F2F0E9] px-2.5 py-1 rounded-md">Tailwind CSS</span>
-                        <span class="bg-[#F2F0E9] px-2.5 py-1 rounded-md">JavaScript Validation</span>
+                        <span class="bg-[#ECEAE2] px-2.5 py-1 rounded-md">HTML5</span>
+                        <span class="bg-[#ECEAE2] px-2.5 py-1 rounded-md">Tailwind CSS</span>
+                        <span class="bg-[#ECEAE2] px-2.5 py-1 rounded-md">JavaScript Validation</span>
                     </div>
 
-                    <div class="flex gap-4 text-sm font-medium border-t border-[#E5E4DF] pt-4">
-                        <a href="registration.html" class="text-[#141413] hover:text-[#D97757]">Live Form &rarr;</a>
-                        <a href="https://github.com/joshnaibaho294-svg/Student-Registration-System" target="_blank" class="text-[#5C5A55] hover:text-[#141413]">GitHub Repo</a>
+                    <div class="flex gap-4 text-sm font-medium border-t border-[#E0DDD4] pt-4">
+                        <a href="registration.html" class="text-[#1B1C1A] hover:text-[#2C5E4F]">Live Form &rarr;</a>
+                        <a href="https://github.com/joshnaibaho294-svg/Student-Registration-System" target="_blank" class="text-[#5C5A55] hover:text-[#1B1C1A]">GitHub Repo</a>
                     </div>
                 </div>
             </div>
@@ -269,14 +269,14 @@
     </section>
 </main>
 
-<footer class="border-t border-[#E5E4DF] py-6 text-sm text-[#5C5A55]">
+<footer class="border-t border-[#E0DDD4] py-6 text-sm text-[#5C5A55]">
     <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-4">
         <p>&copy; 2026 Joshua Naibaho</p>
         <div class="flex gap-5">
-            <a href="about.html" class="hover:text-[#141413]">About</a>
-            <a href="portfolio.html" class="hover:text-[#141413]">Portfolio</a>
-            <a href="grade.html" class="hover:text-[#141413]">Grade System</a>
-            <a href="registration.html" class="hover:text-[#141413]">Register</a>
+            <a href="about.html" class="hover:text-[#1B1C1A]">About</a>
+            <a href="portfolio.html" class="hover:text-[#1B1C1A]">Portfolio</a>
+            <a href="grade.html" class="hover:text-[#1B1C1A]">Grade System</a>
+            <a href="registration.html" class="hover:text-[#1B1C1A]">Register</a>
         </div>
     </div>
 </footer>
