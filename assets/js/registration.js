@@ -1,7 +1,9 @@
+// ambil elemen form, tombol reset, dan kotak ringkasan sukses
 const registerForm = document.getElementById("registerForm");
 const resetBtn = document.getElementById("resetBtn");
 const successBox = document.getElementById("successBox");
 
+// ambil semua input form registrasi
 const fullNameInput = document.getElementById("fullName");
 const nimInput = document.getElementById("nim");
 const phoneInput = document.getElementById("phone");
@@ -11,6 +13,7 @@ const passwordInput = document.getElementById("password");
 const confirmInput = document.getElementById("confirmPassword");
 const agreeInput = document.getElementById("agree");
 
+// tampilkan pesan error di bawah input yang salah
 function showError(inputEl, errorId, message) {
     const errorEl = document.getElementById(errorId);
     errorEl.textContent = message;
@@ -21,6 +24,7 @@ function showError(inputEl, errorId, message) {
     }
 }
 
+// hapus pesan error kalau inputnya sudah benar
 function clearError(inputEl, errorId) {
     const errorEl = document.getElementById(errorId);
     errorEl.textContent = "";
@@ -31,6 +35,7 @@ function clearError(inputEl, errorId) {
     }
 }
 
+// cek nama lengkap (minimal 3 huruf, tanpa angka)
 function validateName() {
     const val = fullNameInput.value.trim();
     const nameRegex = /^[a-zA-Z\s'.-]{3,}$/;
@@ -46,6 +51,7 @@ function validateName() {
     return true;
 }
 
+// cek NIM (harus angka 7 sampai 10 digit)
 function validateNim() {
     const val = nimInput.value.trim();
     const nimRegex = /^\d{7,10}$/;
@@ -61,6 +67,7 @@ function validateNim() {
     return true;
 }
 
+// cek nomor HP (awalan 08 atau 62)
 function validatePhone() {
     const val = phoneInput.value.trim();
     const phoneRegex = /^(08|62)\d{8,12}$/;
@@ -76,6 +83,7 @@ function validatePhone() {
     return true;
 }
 
+// cek email kampus (wajib pakai domain @unai.edu)
 function validateEmail() {
     const val = emailInput.value.trim();
     const emailRegex = /^[a-zA-Z0-9._%+-]+@unai\.edu$/;
@@ -91,15 +99,17 @@ function validateEmail() {
     return true;
 }
 
+// cek apakah jurusan sudah dipilih
 function validateMajor() {
     if (!majorInput.value) {
-    showError(majorInput, "errorMajor", "Please select your major.");
+        showError(majorInput, "errorMajor", "Please select your major.");
         return false;
     }
     clearError(majorInput, "errorMajor");
     return true;
 }
 
+// cek kecukupan si password apakah strong enough (minimal 8 karakter, ada huruf besar, kecil, dan angka)
 function validatePassword() {
     const val = passwordInput.value;
     const passRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).{8,}$/;
@@ -115,6 +125,7 @@ function validatePassword() {
     return true;
 }
 
+// mempastikan konfirmasi password sama dengan password utama
 function validateConfirm() {
     const val = confirmInput.value;
     if (!val) {
@@ -129,6 +140,7 @@ function validateConfirm() {
     return true;
 }
 
+// ngepastiian checkbox persetujuan sudah dicentang
 function validateAgree() {
     if (!agreeInput.checked) {
         showError(agreeInput, "errorAgree", "You must confirm that your data is accurate.");
@@ -138,6 +150,7 @@ function validateAgree() {
     return true;
 }
 
+// validasi langsung tiap kali user mengetik atau ganti pilihan
 fullNameInput.addEventListener("input", validateName);
 nimInput.addEventListener("input", validateNim);
 phoneInput.addEventListener("input", validatePhone);
@@ -150,6 +163,7 @@ passwordInput.addEventListener("input", () => {
 confirmInput.addEventListener("input", validateConfirm);
 agreeInput.addEventListener("change", validateAgree);
 
+// menggggcek semua validasi pas form disubmit
 registerForm.addEventListener("submit", function (e) {
     e.preventDefault();
 
@@ -183,6 +197,7 @@ registerForm.addEventListener("submit", function (e) {
     }
 });
 
+// ngbersihkan semua pesan error dan sembunyikan kotak sukses pas tombol reset diklik
 resetBtn.addEventListener("click", function () {
     clearError(fullNameInput, "errorName");
     clearError(nimInput, "errorNim");

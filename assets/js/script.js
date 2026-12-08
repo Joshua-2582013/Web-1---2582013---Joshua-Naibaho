@@ -11,7 +11,7 @@ const report = document.getElementById("report");
 const feedback = document.getElementById("feedback");
 const historyContainer = document.getElementById("history");
 
-// muat riwayat dari localStorage
+// muat riwayat dari loclStorage
 let calculationHistory = [];
 try {
     calculationHistory = JSON.parse(localStorage.getItem("calculationHistory")) || [];
@@ -24,7 +24,7 @@ function calculateAverage(score1, score2, score3) {
     return (score1 + score2 + score3) /3;
 }
 
-// perhitungan Nilai
+// perhitungan Nilaii
 function determineGrade(average) {
     const rounded = Math.round(average);
 
@@ -89,7 +89,7 @@ function displayHistory() {
     });
 }
 
-// handler calculate buttton (submit)
+// handler calculate buttton (submit')
 form.addEventListener("submit", function (event) {
     event.preventDefault();
 
